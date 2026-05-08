@@ -1,0 +1,18 @@
+{
+  "name": "tonirovka",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ТОНИРОВКА — 3D open-world driving/tuning game set in a post-Soviet Russian city at night",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

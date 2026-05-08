@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>ТОНИРОВКА</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='%23ff0080' font-family='monospace' font-weight='900'%3ET%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <div id="loader">
+      <div class="loader-glyph">ТОНИРОВКА</div>
+      <div class="loader-sub">грузим город…</div>
+    </div>
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="hud-time">02:00</div>
+        <div class="hud-money">₽ <span id="money">15 000</span></div>
+        <div class="hud-radio">
+          <span id="radio-name">RADIO ШАНСОН</span>
+          <span id="radio-track">— тишина —</span>
+        </div>
+      </div>
+      <div class="hud-bottom">
+        <div class="hud-speed"><span id="speed">0</span><sub>км/ч</sub></div>
+        <div class="hud-gear" id="gear">N</div>
+        <div class="hud-rpm"><div id="rpm-bar"></div></div>
+        <div class="hud-tint">тонировка <span id="tint-pct">35</span>%</div>
+        <div class="hud-tip">
+          <kbd>WASD</kbd> ехать
+          <kbd>SPACE</kbd> ручник
+          <kbd>H</kbd> крякалка
+          <kbd>T</kbd> тюнинг
+          <kbd>R</kbd> радио
+          <kbd>C</kbd> камера
+          <kbd>N</kbd> ночь/день
+          <kbd>F</kbd> пневма
+        </div>
+      </div>
+      <div id="bass-shake" class="bass-shake"></div>
+      <div id="subwoofer-overlay" class="subwoofer-overlay hidden">
+        <div class="sub-pulse" id="sub-pulse"></div>
+        <div class="led-strip"></div>
+      </div>
+      <div id="dpc-warning" class="dpc-warning hidden">
+        ВНИМАНИЕ! ДПС с радаром — притонировка слишком тёмная
+      </div>
+      <div id="toast" class="toast"></div>
+    </div>
+
+    <div id="tuning" class="panel hidden">
+      <div class="panel-header">
+        <h1>ТЮНИНГ</h1>
+        <div class="panel-sub">«80% игры — это покрутить тачку»</div>
+        <button class="close" data-close="tuning">✕</button>
+      </div>
+      <div class="panel-body">
+        <nav class="tabs" id="tuning-tabs"></nav>
+        <section class="tab-content" id="tab-content"></section>
+      </div>
+      <div class="panel-footer">
+        <div class="garage-balance">в кармане: ₽ <span id="balance">15 000</span></div>
+        <button id="apply-look" class="cta">ВЫЙТИ ВО ДВОР</button>
+      </div>
+    </div>
+
+    <div id="radio-overlay" class="panel-mini hidden">
+      <h2>РАДИО</h2>
+      <ul id="radio-list"></ul>
+    </div>
+
+    <div id="garage-pin" class="garage-pin hidden">
+      <kbd>E</kbd> зайти в гараж (тюнинг)
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
